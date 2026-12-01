@@ -48,7 +48,7 @@
     "jest": "^30.2.0",
     "oxfmt": "^0.80.0",
     "oxlint": "^1.94.0",
-    "oxlint-tsgolint": "^7.0.2007",
+    "oxlint-tsgolint": "^7.0.2009",
     "ts-jest": "^29.4.6",
     "typescript": "^6.0.2"
   },
